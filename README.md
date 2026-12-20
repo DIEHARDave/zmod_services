@@ -1,5 +1,7 @@
 # zmod_services
 
+> **Parts:** the printers, boards, readers and other gear that go with this project are listed at [projects.die-hard.net/gear](https://projects.die-hard.net/gear) (Amazon affiliate links).
+
 Adds **Service Control** to the power menu in Mainsail and Fluidd on Zmod printers (Flashforge AD5X, AD5M, Creator 5 Pro). It works like it does on a systemd printer: each service shows whether it is running and has start, stop and restart buttons.
 
 ## Why Zmod doesn't have it
